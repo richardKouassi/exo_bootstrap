@@ -1,0 +1,153 @@
+*{
+    font-family: 'Roboto', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* LE STYLE DE LA BARRE DE NAVIGATION*/
+.head-nav{
+    background: rgb(243, 198, 114);
+    font-family: 'Roboto', sans-serif;
+    box-shadow: 1px 1px 3px black;
+    z-index: 1;
+
+}
+
+.nav-item .nav-link:hover{
+    box-shadow: 1px 1px 3px black;
+    color: aliceblue;
+}
+
+
+/*LE STYLE DE LA SECTION HERO*/
+
+.heroes{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, .5)), url('../img/img3.jfif');
+    background-attachment: no-repeat;
+    background-size:100%, cover;
+    background-attachment: fixed;
+    background-color: transparent;
+    padding-top: 20px;
+    height: 500px;
+}
+
+
+.heroes .col-md-12{
+    margin-top: 100px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.heroes h2{
+    text-align: center;
+    color: aliceblue;
+}
+
+.heroes button{
+    background: rgb(243, 198, 114);
+    width: 200px;
+    margin-left: 40%;
+    margin-top: 50px;
+    position: relative;
+}
+
+.heroes button:hover{
+    color: aliceblue;
+    box-shadow: 1px 1px 3px black;
+} 
+
+
+.heroes button a{
+    text-decoration: none;
+    color: black;
+}
+.heroes button a:hover{
+    color: aliceblue;
+}
+
+/*LE STYLE DE LA SECTION MENU*/
+.menu{
+    padding: 1%;
+}
+.menu h2{
+    margin-top: 0px;
+    text-align: center;
+    background: rgba(41,33,26,.2);
+    margin-left: 35%;
+    margin-right: 35%;
+}
+ .menu .container-fluid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 30px;
+ }
+
+
+ .menu .container-fluid .card{
+    height: px;
+    box-shadow: 1px 1px 3px solid black;
+ }
+
+
+ /*LE STYLE DE LA SECTION A PROPOS DE NOUS*/
+
+ .about h2{
+    margin-top: 20px;
+    text-align: center;
+    background: rgba(41,33,26,.2);
+    margin-left: 35%;
+    margin-right: 35%;
+ }
+
+ .about .container{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, .3)), url('../img/img5.jpg');
+ }
+
+ .about .container .card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+    height: 300px;
+    margin-top: 15px;
+ }
+ 
+/*LE STYLE DE LA SECTION CONTACT*/
+
+.contact{
+    margin: 20px 15%;
+    background: rgba(41,33,26,.2);
+}
+
+
+/*LE STYLE DU FOOTER*/
+footer{ 
+    height: 40px;
+    text-align: center;
+}
+
+footer .container-fluid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: bold;
+    background: rgba(41, 33, 26, .2);
+    line-height: larger;
+}
+
+footer .container-fluid p{
+    font-weight: lighter;
+    font-style: italic;
+}
+
+footer .social a{
+    text-decoration: none;
+}
